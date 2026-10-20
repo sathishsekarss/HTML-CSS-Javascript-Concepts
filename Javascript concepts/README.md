@@ -30,6 +30,7 @@ Table of contents
 25. [Navigator.language in javascript](#navigator.language-in-javascript)
 26. [Collation in javascript](#collation-in-javascript)
 27. [Segmentation in javascript](#segmentation-in-javascript)
+28. [Import maps in javasccript](#import-maps-in-javascript)
 
 ## Variable declaration
 Types of variable declaration: let, var, and const
@@ -448,3 +449,12 @@ you
 ?
 ```
 Types of granularity are: grapheme, word, sentence.
+
+## import-maps-in-javascript
+Import maps allow developers to instead specify almost any text they want in the module specifier when importing a module; the map provides a corresponding value that will replace the text when the module URL is resolved.
+
+eg:
+```
+    import { name as circleName } from "https://example.com/shapes/circle.js";
+    import { name as squareName, draw } from "./shapes/square.js;
+```
