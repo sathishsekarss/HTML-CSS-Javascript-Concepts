@@ -5,6 +5,7 @@ Table of contents
 - [Adding videos and audios to web pages](#Adding-videos-and-audios-to-web-pages)
 - [Adding objects and Iframes in HTML pages](#Adding-objects-and-Iframes-in-HTML-pages)
 - [why not to use div for everything](#why-to-avoid-using-div)
+- [What are HTML entities](#what-are-html-entities)
 
 # Head tag
 
@@ -96,3 +97,6 @@ The other one is vector image. The example of vector image is svg’s.  They con
 ## why-to-avoid-using-div
 
 Div is called as no semantic html element.  It doesn't convey any proper meaning why we are using in html page.  It's always best to use Proper semanatic html element.  Only use div whenever it is necessary.  It increased accessibility score for a site.
+
+## what-are-html-entities
+HTML entities are special codes used to display reserved characters, invisible spaces, and symbols on a webpage. Every entity begins with an ampersand (&) and ends with a semicolon (;).
